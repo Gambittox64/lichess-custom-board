@@ -1,0 +1,5 @@
+/* Apunta al contenedor del tablero de Lichess */
+cg-board {
+    background-image: url('chrome-extension://__MSG_@@extension_id__/mi-tablero.png') !important;
+    background-size: cover !important;
+}
